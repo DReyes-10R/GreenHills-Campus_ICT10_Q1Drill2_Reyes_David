@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!-- Pyscript stylesheet-->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    
+    <!-- Pyscript Module -->
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    
+    <!-- External CSS-->
+    <link rel="stylesheet" href="style.css">
+
+     <!-- Pyscript-->
+    <py-script src="main.py"></py-script>
+
+    <title>String Showcase: My Basic Info</title>
+</head>
+<body>
+    <div class="container">
+    <h1>String Showcase: My Basic Info</h1>
+    <form>
+       <form>
+        <input id="name" type="text" class="placeholder" placeholder="Enter your name">
+        <input id="age" type="number" class="placeholder" placeholder="Enter your age">
+        <input id="school" type="text" class="placeholder" placeholder="School">
+        
+        <!-- button -->
+        <input type="button" class="button" py-click="generate_message" value="Generate Message">
+
+    </form>
+
+    <div class="output-container">
+            <div id="output"></div>
+        </div>
+    </div>
+</body>
+</html
